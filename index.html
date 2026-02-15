@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Abasiekong 🤍</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom right, #ffd6e8, #fff5f9);
+      font-family: Georgia, serif;
+      text-align: center;
+      color: #444;
+    }
+
+    .container {
+      max-width: 750px;
+      margin: 80px auto;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #e60073;
+      font-size: 36px;
+    }
+
+    p {
+      font-size: 20px;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    input {
+      padding: 10px;
+      border-radius: 20px;
+      border: 1px solid #ccc;
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      border-radius: 20px;
+      border: none;
+      background-color: #ff80bf;
+      color: white;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+
+    #protectedContent {
+      display: none;
+      margin-top: 40px;
+    }
+
+    .heart {
+      position: fixed;
+      font-size: 20px;
+      animation: float 6s linear infinite;
+    }
+
+    @keyframes float {
+      from {
+        transform: translateY(100vh);
+        opacity: 1;
+      }
+      to {
+        transform: translateY(-10vh);
+        opacity: 0;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Enter Password 🤍</h1>
+
+    <input type="password" id="passwordInput" placeholder="Enter password">
+    <button onclick="checkPassword()">Unlock 💕</button>
+
+    <div id="protectedContent">
+
+      <h1>To Abasiekong 🤍</h1>
+
+      <p>
+      “Abasiekong added you.”
+      </p>
+
+      <p>
+      I used to see those words almost every day.  
+      At first, they didn’t mean anything special to me.  
+      I was with someone. I thought I was happy. I wanted to be happy.
+      </p>
+
+      <p>
+      But every time I opened Snapchat, there it was —  
+      “Add Abasiekong back…”  
+      It became part of my routine. Just another notification.  
+      And one day, randomly, I said forget it… and I added you back.
+      </p>
+
+      <p>
+      That small decision changed everything.
+      </p>
+
+      <p>
+      My life changed for the better.  
+      My smile wasn’t the same.  
+      My laugh wasn’t the same.  
+      My whole heart wasn’t the same.
+      </p>
+
+      <p>
+      I am beyond grateful for having you in my life.  
+      For meeting a man like you.  
+      You’ve shown me care, attention, love, patience, and kindness in ways I didn’t even know I needed.
+      </p>
+
+      <p>
+      I want to be there for you — always.  
+      I want to grow with you.  
+      I want to understand you.  
+      I want to love you deeply and gently.  
+      I want to support you the way you support me.  
+      I want to kiss you forever.
+      </p>
+
+      <p>
+      I love you.
+      </p>
+
+      <p>
+      I made this just to make you smile…  
+      to show you how far I’m willing to go for you.  
+      To understand you. To love you. To choose you.
+      </p>
+
+      <p>
+      Thank you for being my everything.
+      </p>
+
+      <p>
+      Forever yours,  
+      Gold (my sol) 💗  
+      Made Feb 1, 2026 for Feb 14, 2026
+      </p>
+
+    </div>
+  </div>
+
+  <script>
+    function checkPassword() {
+      var password = document.getElementById("passwordInput").value;
+      if (password === "july16") {
+        document.getElementById("protectedContent").style.display = "block";
+      } else {
+        alert("Wrong password 🤍");
+      }
+    }
+
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "🤍";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 20 + 15 + "px";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 6000);
+    }
+
+    setInterval(createHeart, 700);
+  </script>
+
+</body>
+</html>
